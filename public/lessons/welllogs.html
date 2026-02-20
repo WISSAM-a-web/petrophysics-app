@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Well Logging</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <h1>Chapter 3: Well Logging</h1>
+  <p>Well logging is used to measure rock and fluid properties...</p>
+
+  <canvas id="logChart"></canvas>
+
+  <script>
+  const ctx = document.getElementById('logChart');
+  new Chart(ctx, {
+    type: 'line',
+    data: {
+      labels: [1000,1100,1200,1300,1400],
+      datasets: [{label:'Gamma Ray', data:[60,70,55,80,65]}]
+    }
+  });
+  </script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Reservoir Simulation</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<h1>Reservoir Simulation</h1>
+<canvas id="reservoirChart"></canvas>
+
+<script>
+const ctx = document.getElementById('reservoirChart');
+new Chart(ctx, {
+  type: 'line',
+  data: { labels:[0,1,2,3], datasets:[{label:'Pressure', data:[10,12,11,13]}] }
+});
+</script>
+</body>
+</html>

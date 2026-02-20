@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Porosity</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="/js/charts.js"></script>
+  <script src="/js/calculations.js"></script>
+</head>
+<body>
+  <h1>Chapter 1: Porosity</h1>
+  <p>Porosity is the percentage of void space in a rock...</p>
+
+  <h2>Calculation</h2>
+  <input id="vp" placeholder="Pore Volume">
+  <input id="vt" placeholder="Total Volume">
+  <button onclick="calculatePorosity()">Calculate</button>
+  <p id="result"></p>
+
+  <canvas id="porosityChart"></canvas>
+</body>
+</html>
